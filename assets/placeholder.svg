@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f2f4f5"/>
+  <circle cx="200" cy="150" r="36" fill="#ff4500"/>
+  <text x="200" y="230" text-anchor="middle" fill="#7f9799" font-family="Inter, sans-serif" font-size="18">Narnj</text>
+</svg>
