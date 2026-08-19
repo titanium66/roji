@@ -159,7 +159,7 @@
           </form>
           <div class="header-actions">
             <div class="lang-switch" id="lang-switch">
-              <button class="lang-btn" type="button" id="lang-btn">${t("language")}</button>
+              <button class="lang-btn" type="button" id="lang-btn">${state.lang === "ku" ? t("kurdish") : state.lang === "ar" ? t("arabic") : "EN"}</button>
               <div class="lang-menu">
                 <button type="button" data-lang="ku" class="${state.lang === "ku" ? "is-active" : ""}">${t("kurdish")}</button>
                 <button type="button" data-lang="ar" class="${state.lang === "ar" ? "is-active" : ""}">${t("arabic")}</button>
